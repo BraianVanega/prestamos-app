@@ -60,6 +60,10 @@ export function agendaCobros(prestamos: PrestamoParaAgenda[], hoy: Fecha, dias: 
 
 const ORDEN_RIESGO: Record<NivelRiesgo, number> = { negro: 0, rojo: 1, naranja: 2, amarillo: 3, verde: 4 };
 
+/** El nivel más grave de la lista (verde si está vacía). */
+export const peorRiesgo = (niveles: NivelRiesgo[]): NivelRiesgo =>
+  niveles.reduce<NivelRiesgo>((peor, n) => (ORDEN_RIESGO[n] < ORDEN_RIESGO[peor] ? n : peor), "verde");
+
 export interface PrestamoEnAtraso {
   id: string;
   riesgo: NivelRiesgo;

@@ -124,7 +124,7 @@ en mono.
 
 ## Navegación
 
-Seis secciones por tarea (`src/components/app/secciones.ts`):
+Siete secciones por tarea (`src/components/app/secciones.ts`):
 
 | Sección | Rutas | Qué tiene |
 |---|---|---|
@@ -133,13 +133,14 @@ Seis secciones por tarea (`src/components/app/secciones.ts`):
 | Préstamos | `/prestamos` | Listado · ficha (cuotas, cobros, editar) |
 | Clientes | `/clientes` | Ficha: deuda, saldo a favor, préstamos |
 | Plata | `/socios`, `/efectivo`, `/terceros` | Caja y socios · efectivo · terceros (pestañas) |
+| Reportes | `/reportes` | Préstamos, cuotas, morosos y finalizados · descarga a Excel |
 | Historial | `/anulaciones` | Todo lo que pasó, incluso lo anulado |
 
 - **Escritorio:** barra lateral de 232px + barra superior de 64px con buscador
   (cliente, DNI o N°), menú "Nuevo" (préstamo, cliente, aporte, conversión) y botón
   "Registrar cobro" siempre visibles.
 - **Celular:** barra inferior con Inicio, Cobros, "+" central, Préstamos y Plata. El
-  "+" ofrece registrar cobro y las altas. Clientes e Historial quedan en el menú de
+  "+" ofrece registrar cobro y las altas. Clientes, Reportes e Historial quedan en el menú de
   arriba.
 
 ## Componentes clave

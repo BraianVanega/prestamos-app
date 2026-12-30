@@ -1,5 +1,5 @@
 /**
- * Menú por tarea (DESIGN.md › Navegación): 6 secciones. Cada una abarca
+ * Menú por tarea (DESIGN.md › Navegación): 7 secciones. Cada una abarca
  * las rutas de `rutas`; Plata agrupa socios, efectivo y terceros.
  */
 export const SECCIONES = [
@@ -8,12 +8,13 @@ export const SECCIONES = [
   { clave: "prestamos", href: "/prestamos", etiqueta: "Préstamos", rutas: ["/prestamos"] },
   { clave: "clientes", href: "/clientes", etiqueta: "Clientes", rutas: ["/clientes"] },
   { clave: "plata", href: "/socios", etiqueta: "Plata", rutas: ["/socios", "/efectivo", "/terceros"] },
+  { clave: "reportes", href: "/reportes", etiqueta: "Reportes", rutas: ["/reportes"] },
   { clave: "historial", href: "/anulaciones", etiqueta: "Historial", rutas: ["/anulaciones"] },
 ] as const;
 
 export type ClaveSeccion = (typeof SECCIONES)[number]["clave"];
 
-/** En el celular la barra inferior lleva 4 secciones; Clientes e Historial van al menú. */
+/** En el celular la barra inferior lleva 4 secciones; Clientes, Reportes e Historial van al menú. */
 export const SECCIONES_MOVIL: readonly ClaveSeccion[] = ["inicio", "cobros", "prestamos", "plata"];
 
 /** Atajos del menú "Nuevo" y del "+" del celular. */

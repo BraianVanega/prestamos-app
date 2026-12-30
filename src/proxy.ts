@@ -46,6 +46,7 @@ export async function proxy(request: NextRequest) {
   return response;
 }
 
+// /api/cron/* no usa sesión: la ruta valida CRON_SECRET.
 export const config = {
-  matcher: ["/((?!_next/static|_next/image|favicon.ico|.*\\.(?:png|jpg|jpeg|svg|webp|ico)$).*)"],
+  matcher: ["/((?!api/cron/|_next/static|_next/image|favicon.ico|.*\\.(?:png|jpg|jpeg|svg|webp|ico)$).*)"],
 };
